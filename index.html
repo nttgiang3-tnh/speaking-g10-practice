@@ -31,6 +31,8 @@
   h3{font-size:1.2rem;margin:16px 0 6px;color:var(--accent)}
   p{margin:6px 0}
   .sub{color:var(--muted);font-size:1.15rem}
+  .msg10tin{background:#fff7e6;border:2px solid #f2b705;border-radius:16px;padding:16px 18px;margin:14px 0;font-size:1.15rem;line-height:1.55;color:#3d2c00}
+  .msg10tin b{color:#8a5a00}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;
     padding:20px;margin:14px 0;box-shadow:0 2px 8px rgba(30,41,59,.06)}
   .btn{display:inline-block;border:none;cursor:pointer;border-radius:12px;
@@ -162,6 +164,7 @@ function renderHome(){
   const html =
     "<h1>Speaking Practice — Grade 10</h1>" +
     "<p class='sub'>Units 1–5 &bull; Part 1 Pair Discussion &bull; Part 2 Questions &amp; Answers</p>" +
+    "<div class='msg10tin'><b>Các em lớp 10 Tin thân mến!</b> Đây là app ôn thi <b>Speaking cuối kì</b> của chúng ta (Units 1–5). App có 2 phần: <b>Part 1</b> — thảo luận cặp 2 phút (5 chủ đề, có tranh minh hoạ, từ vựng, ý tưởng và bài mẫu); <b>Part 2</b> — 50 câu hỏi cá nhân (mỗi câu có từ vựng, ý tưởng và bài mẫu). Các em mở app bằng trình duyệt <b>Chrome</b>, bấm nút micro 🎤 để nói thử — app sẽ hiện lại lời các em đã nói. Nhớ <b>tự nói trước rồi mới xem bài mẫu</b> nhé. Chúc các em ôn tập tốt và thi thật tự tin! — Cô Giang</div>" +
     "<div class='card'><h2 style='margin-top:0'>Your progress</h2>" +
     "<p id='home-p1-prog'>Part 1: " + progress.p1.length + "/5 topics practised</p>" +
     "<div class='progbar'><div style='width:" + (progress.p1.length/5*100) + "%'></div></div>" +
